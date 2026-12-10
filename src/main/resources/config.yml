@@ -1,0 +1,33 @@
+# How long (minutes) the random "haunt" mode runs for a target
+haunt-minutes: 10
+
+# Names used by ghost chat / haunt mode
+fake-names:
+  - Entity303
+  - null
+  - Steve_
+  - xX_unknown_Xx
+
+# Messages used by ghost chat (shown as normal chat: <name> message)
+creepy-messages:
+  - "behind you"
+  - "you shouldn't have dug there"
+  - "why did you leave"
+  - "i can see your base"
+  - "stop mining"
+  - "are you alone?"
+
+# Titles used by the fake advancement prank
+fake-advancements:
+  - "I See You"
+  - "Don't Look Back"
+  - "Not Alone"
+
+# Stalker mode (random Herobrine / mob visions) duration in minutes
+stalker-minutes: 15
+
+# Herobrine skin. Name is looked up from Mojang (server must be online-mode).
+# Change it to any account whose skin has white eyes, or paste a texture below.
+herobrine-skin-name: "Herobrine"
+herobrine-texture-value: ""
+herobrine-texture-signature: ""

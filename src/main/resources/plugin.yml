@@ -1,0 +1,9 @@
+name: TheTroller
+version: '${version}'
+main: dev.troller.TrollerPlugin
+api-version: '26.3'
+description: Private prank remote.
+permissions:
+  troller.use:
+    description: Craft and use the troller remote
+    default: true
